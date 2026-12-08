@@ -1,0 +1,351 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SH SHOES - Contact Us</title>
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f4f4;
+    color: #222;
+}
+
+/* Header */
+
+header {
+    background: #111;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 32px;
+}
+
+header span {
+    color: #ffb900;
+}
+
+/* Navigation */
+
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+}
+
+nav a:hover {
+    color: #ffb900;
+}
+
+/* Contact Section */
+
+.contact {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.contact h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.contact p {
+    margin-bottom: 20px;
+}
+
+/* Contact Form */
+
+.form-box {
+    background: white;
+    max-width: 550px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px #ccc;
+    text-align: left;
+}
+
+.form-box label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.form-box input,
+.form-box select,
+.form-box textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-bottom: 18px;
+}
+
+.form-box button {
+    background: #111;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.form-box button:hover {
+    background: #ffb900;
+    color: black;
+}
+
+/* Shoe Care Tips */
+
+.tips {
+    background: #111;
+    color: white;
+    padding: 25px;
+    margin: 25px 7%;
+    border-radius: 8px;
+}
+
+.tips summary {
+    color: #ffb900;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.tips p {
+    margin-top: 15px;
+    line-height: 1.6;
+}
+
+/* Contact Information */
+
+.info {
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.info h2 {
+    margin-bottom: 20px;
+}
+
+.info p {
+    margin: 12px;
+}
+
+/* Footer */
+
+footer {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer a {
+    color: #ffb900;
+    text-decoration: none;
+}
+
+@media(max-width: 500px) {
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    .contact h2 {
+        font-size: 25px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Header -->
+
+<header>
+
+    <h1>SH <span>SHOES</span></h1>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="index.html#products">Collection</a>
+        <a href="index.html#about">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+</header>
+
+<main>
+
+<!-- Contact Heading -->
+
+<section class="contact">
+
+    <h2>CONTACT US</h2>
+
+    <p>
+        Welcome to SH SHOES!
+        Have any questions about our shoes?
+        We are happy to help you.
+    </p>
+
+    <hr>
+
+</section>
+
+<!-- Contact Form -->
+
+<section class="form-box">
+
+    <h2 style="text-align:center; margin-bottom:25px;">
+        Get In Touch
+    </h2>
+
+    <form>
+
+        <label for="name">Your Name:</label>
+
+        <input type="text"
+        id="name"
+        name="name"
+        placeholder="Enter your name"
+        required>
+
+        <label for="email">Email:</label>
+
+        <input type="email"
+        id="email"
+        name="email"
+        placeholder="Enter your email"
+        required>
+
+        <label for="shoe">Select Your Favourite Shoes:</label>
+
+        <select id="shoe" name="shoe">
+
+            <option>Nike Air Jordan</option>
+            <option>Adidas Superstar</option>
+            <option>Jordan Red</option>
+            <option>Other Shoes</option>
+
+        </select>
+
+        <label for="message">Your Message:</label>
+
+        <textarea
+        id="message"
+        name="message"
+        rows="4"
+        placeholder="Write your message here"></textarea>
+
+        <button type="submit">SUBMIT</button>
+
+    </form>
+
+</section>
+
+<!-- Shoe Care Tips -->
+
+<section class="tips">
+
+    <h2 style="margin-bottom:15px;">
+        Shoe Care Tips
+    </h2>
+
+    <details>
+
+        <summary>Click Here to View Shoe Care Tips</summary>
+
+        <p>
+            1. Clean your shoes regularly.
+            <br><br>
+            2. Keep your shoes away from water.
+            <br><br>
+            3. Store shoes in a clean and dry place.
+            <br><br>
+            4. Use suitable shoe cleaning products.
+            <br><br>
+            5. Keep your shoes in good condition.
+        </p>
+
+    </details>
+
+</section>
+
+<!-- Contact Information -->
+
+<section class="info">
+
+    <h2>Our Contact Information</h2>
+
+    <p>Email: SHshoes@gmail.com</p>
+
+    <p>Phone: +92 334 64390284</p>
+
+    <p>Location: Pakistan</p>
+
+    <p>
+        Email Us:
+        <a href="mailto:SHshoes@gmail.com">
+            SHshoes@gmail.com
+        </a>
+    </p>
+
+</section>
+
+</main>
+
+<!-- Back to Home -->
+
+<section style="text-align:center; padding:20px;">
+
+    <a href="index.html"
+    style="background:#ffb900; color:black;
+    padding:12px 25px; text-decoration:none;
+    border-radius:5px; font-weight:bold;">
+
+        BACK TO HOME
+
+    </a>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+    <h3>SH SHOES</h3>
+
+    <p>Style | Comfort | Quality</p>
+
+    <br>
+
+    <p>© 2026 SH SHOES | All Rights Reserved</p>
+
+    <p>Designed by Umer Shah</p>
+
+</footer>
+
+</body>
+</html>
